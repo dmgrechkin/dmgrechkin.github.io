@@ -61,6 +61,7 @@ function render(lang) {
     'Research interests and publications by Dmitry Grechkin on healthcare financing, expenditure forecasting and digital health.',
     'Научные интересы и публикации Дмитрия Гречкина о финансировании здравоохранения, прогнозировании расходов и цифровом здравоохранении.',
   );
+  const elibraryUrl = profile.profiles.find(([label]) => label === 'eLIBRARY.RU')?.[2];
   const nav = [
     ['research', l('Research', 'Исследования')],
     ['publications', l('Publications', 'Публикации')],
@@ -156,6 +157,9 @@ ${Object.entries(alternates).map(([code, path]) => `  <link rel="alternate" href
       <h2>${l('Selected publications', 'Избранные публикации')}</h2>
       <ol class="entries" role="list">${publications}
       </ol>
+      ${elibraryUrl ? `<div class="publication-catalogue">
+        <a class="source" href="${escape(elibraryUrl)}">${l('More publications on eLIBRARY.RU', 'Другие публикации в eLIBRARY.RU')} ${arrow}</a>
+      </div>` : ''}
     </section>
   </main>
   <footer class="wrap">© ${escape(name)}</footer>
