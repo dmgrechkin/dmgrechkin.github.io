@@ -179,7 +179,6 @@ h2 { font-size: clamp(1.5rem, 3.2vw, 2rem); }
 }
 .meta { margin: .25rem 0; }
 .source { gap: .45rem; padding-inline: .5rem; margin-inline-start: -.5rem; }
-.publication-catalogue { margin-top: 1rem; }
 footer { border-top: 1px solid var(--line); padding-block: 1.5rem 2.5rem; }
 
 .skip { position: absolute; inset-inline-start: 1rem; top: -10rem; padding: .75rem; background: var(--bg); }
