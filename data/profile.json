@@ -29,6 +29,10 @@
       "Математическая экономика"
     ],
     [
+      "Economics of Innovation",
+      "Экономика инноваций"
+    ],
+    [
       "Econometric Modeling",
       "Эконометрическое моделирование"
     ],
@@ -145,12 +149,12 @@
     "ru": "Дмитрий Гречкин"
   },
   "role": {
-    "en": "Mathematical & computational methods in healthcare",
-    "ru": "Математические и вычислительные методы в здравоохранении"
+    "en": "Mathematical and Instrumental Methods in Economics · Economics of Innovation",
+    "ru": "Математические и инструментальные методы в экономике · Экономика инноваций"
   },
   "bio": {
-    "en": "My research interests lie at the intersection of mathematical economics, healthcare financing and information technology. I focus on healthcare expenditure forecasting, medical savings accounts and digital health.",
-    "ru": "Мои научные интересы находятся на стыке математической экономики, финансирования здравоохранения и информационных технологий. Основные направления — прогнозирование расходов на здравоохранение, медицинские накопительные счета и цифровое здравоохранение."
+    "en": "Research interests: digital health, medical savings accounts, and AI in medicine.",
+    "ru": "Область интересов: цифровое здравоохранение, медицинские накопительные счета и искусственный интеллект в медицине."
   },
   "authors": {
     "en": "E. V. Sokolov, D. A. Grechkin",
@@ -163,5 +167,9 @@
   "affiliation": {
     "en": "Bauman Moscow State Technical University",
     "ru": "МГТУ им. Н. Э. Баумана"
+  },
+  "workplace": {
+    "en": "I work at Yandex",
+    "ru": "Работаю в Яндексе"
   }
 }
