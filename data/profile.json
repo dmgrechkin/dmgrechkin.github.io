@@ -1,0 +1,167 @@
+{
+  "site": "https://dmgrechkin.github.io",
+  "avatar": "/assets/portrait.jpg",
+  "profiles": [
+    [
+      "ORCID",
+      "0009-0007-6662-9038",
+      "https://orcid.org/0009-0007-6662-9038"
+    ],
+    [
+      "Google Scholar",
+      "",
+      "https://scholar.google.com/citations?user=PRhNCGYAAAAJ"
+    ],
+    [
+      "OpenAlex",
+      "A5086169684",
+      "https://openalex.org/authors/A5086169684"
+    ],
+    [
+      "GitHub",
+      "@dmgrechkin",
+      "https://github.com/dmgrechkin"
+    ],
+    [
+      "Habr",
+      "@dgrechkin",
+      "https://habr.com/ru/users/dgrechkin/"
+    ]
+  ],
+  "topics": [
+    [
+      "Mathematical Economics",
+      "Математическая экономика"
+    ],
+    [
+      "Econometric Modeling",
+      "Эконометрическое моделирование"
+    ],
+    [
+      "Healthcare Expenditure Forecasting",
+      "Прогнозирование расходов на здравоохранение"
+    ],
+    [
+      "Healthcare Financing",
+      "Финансирование здравоохранения"
+    ],
+    [
+      "Medical Savings Accounts",
+      "Медицинские накопительные счета"
+    ],
+    [
+      "Healthcare Information Systems",
+      "Медицинские информационные системы"
+    ],
+    [
+      "Digital Health",
+      "Цифровое здравоохранение"
+    ],
+    [
+      "Artificial Intelligence in Healthcare",
+      "Искусственный интеллект в здравоохранении"
+    ]
+  ],
+  "publications": [
+    {
+      "year": 2020,
+      "en": "Comparative Analysis of Financing and Organization of Medical Care in Singapore and Russia",
+      "ru": "Сравнительный анализ финансирования и организации медицинского обслуживания в Сингапуре и России",
+      "volume": "1",
+      "issue": "10",
+      "pages": "128–133",
+      "doi": "10.36871/ek.up.p.r.2020.10.01.015",
+      "url": "https://sokolov.expert/uploads/s/n/r/h/nrhavhpaj4pq/file/qQHxopz2.docx",
+      "format": "DOCX"
+    },
+    {
+      "year": 2020,
+      "en": "Development of a Health Financing System in Germany",
+      "ru": "Развитие системы финансирования здравоохранения в Германии",
+      "volume": "2",
+      "issue": "6",
+      "pages": "159–170",
+      "catalogDoi": "10.34684/ek.up.p.r.2020.06.02.022",
+      "url": "https://sokolov.expert/uploads/s/n/r/h/nrhavhpaj4pq/file/So0H4yaU.doc",
+      "format": "DOC"
+    },
+    {
+      "year": 2019,
+      "en": "US Health Care Financing System",
+      "ru": "Система финансирования здравоохранения США",
+      "volume": "5",
+      "issue": "12",
+      "pages": "100–108",
+      "url": "https://sokolov.expert/uploads/s/n/r/h/nrhavhpaj4pq/file/XsbFStQ7.docx",
+      "format": "DOCX"
+    },
+    {
+      "year": 2019,
+      "en": "Development of Health Financing Systems in China",
+      "ru": "Развитие систем финансирования здравоохранения в Китае",
+      "url": "https://sokolov.expert/uploads/s/n/r/h/nrhavhpaj4pq/file/fkKuUaYb.docx",
+      "format": "DOCX"
+    },
+    {
+      "year": 2017,
+      "en": "Health Financing System in Singapore",
+      "ru": "Система финансирования здравоохранения в Сингапуре",
+      "pages": "45–52",
+      "url": "https://sokolov.expert/uploads/s/n/r/h/nrhavhpaj4pq/file/MqnG2aR5.pdf",
+      "format": "PDF"
+    }
+  ],
+  "essays": [
+    {
+      "year": 2026,
+      "en": "Why You Will Never Know That Superintelligence Is Already Here",
+      "ru": "Почему вы никогда не узнаете, что сверхразум уже здесь",
+      "topic": [
+        "AI · Philosophical essay",
+        "ИИ · Философское эссе"
+      ],
+      "url": "https://habr.com/ru/articles/1122678/"
+    },
+    {
+      "year": 2019,
+      "en": "Another “World’s First” SuperApp",
+      "ru": "Очередной «первый в мире» SuperApp",
+      "topic": [
+        "Digital platforms",
+        "Цифровые платформы"
+      ],
+      "url": "https://habr.com/ru/articles/479716/"
+    },
+    {
+      "year": 2019,
+      "en": "On Online Doctor Appointment Services",
+      "ru": "Про сервисы для записи к врачу",
+      "topic": [
+        "Digital health · Market overview",
+        "Цифровое здравоохранение · Обзор рынка"
+      ],
+      "url": "https://habr.com/ru/articles/463369/"
+    }
+  ],
+  "avatarSource": "https://avatars.githubusercontent.com/u/11045866?v=4&s=400",
+  "name": {
+    "en": "Dmitry Grechkin",
+    "ru": "Дмитрий Гречкин"
+  },
+  "role": {
+    "en": "Mathematical & computational methods in healthcare",
+    "ru": "Математические и вычислительные методы в здравоохранении"
+  },
+  "bio": {
+    "en": "My research interests lie at the intersection of mathematical economics, healthcare financing and information technology. I focus on healthcare expenditure forecasting, medical savings accounts and digital health.",
+    "ru": "Мои научные интересы находятся на стыке математической экономики, финансирования здравоохранения и информационных технологий. Основные направления — прогнозирование расходов на здравоохранение, медицинские накопительные счета и цифровое здравоохранение."
+  },
+  "authors": {
+    "en": "E. V. Sokolov, D. A. Grechkin",
+    "ru": "Е. В. Соколов, Д. А. Гречкин"
+  },
+  "journal": {
+    "en": "Ekonomika i upravlenie: problemy, resheniya",
+    "ru": "Экономика и управление: проблемы, решения"
+  }
+}

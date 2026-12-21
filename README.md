@@ -1,2 +1,18 @@
-# dmgrechkin.github.io
-Personal academic and professional website
+# Dmitry Grechkin · Academic website
+
+[English](https://dmgrechkin.github.io/) · [Русский](https://dmgrechkin.github.io/ru/)
+
+Content for both languages lives in `data/profile.json`. To regenerate the
+two static pages, sitemap and robots.txt, run `node scripts/build.mjs` from
+the repository root. Commit the generated files along with their sources.
+GitHub Pages serves the root of `main` directly. No package install is needed.
+
+For a local preview, run `python3 -m http.server 8000` from the repository root,
+then open `http://localhost:8000/` and `http://localhost:8000/ru/`.
+
+## Bibliographic sources
+
+- The comparative Singapore–Russia paper uses the [registered DOI](https://api.crossref.org/works/10.36871/ek.up.p.r.2020.10.01.015).
+- The Germany and United States citations are listed in the [BMSTU library catalogue](https://library.bmstu.ru/Publications/home/AuthorPublications/530f81d3-7d94-41cf-8635-5aab1c418ad6). The catalogue DOI for Germany does not resolve, so the public link points to the co-author's copy.
+- The [co-author's publication list](https://sokolov.expert/courses) provides copies of the Germany, US, China and 2017 Singapore papers. The China and 2017 Singapore entries omit issue details because the catalogue and co-author's list disagree. The English titles for the US and China entries follow the English headings in the co-author’s copies.
+- The portrait was taken from the public GitHub avatar URL recorded in `data/profile.json`. All three essays are listed on the [Habr author page](https://habr.com/ru/users/dgrechkin/articles/).
