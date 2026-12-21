@@ -13,11 +13,6 @@
       "https://scholar.google.com/citations?user=PRhNCGYAAAAJ"
     ],
     [
-      "OpenAlex",
-      "A5086169684",
-      "https://openalex.org/authors/A5086169684"
-    ],
-    [
       "GitHub",
       "@dmgrechkin",
       "https://github.com/dmgrechkin"
@@ -170,7 +165,6 @@
   },
   "featuredProfiles": [
     "ORCID",
-    "Google Scholar",
-    "OpenAlex"
+    "Google Scholar"
   ]
 }
