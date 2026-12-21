@@ -118,38 +118,6 @@
       "format": "PDF"
     }
   ],
-  "essays": [
-    {
-      "year": 2026,
-      "en": "Why You Will Never Know That Superintelligence Is Already Here",
-      "ru": "Почему вы никогда не узнаете, что сверхразум уже здесь",
-      "topic": [
-        "AI · Philosophical essay",
-        "ИИ · Философское эссе"
-      ],
-      "url": "https://habr.com/ru/articles/1122678/"
-    },
-    {
-      "year": 2019,
-      "en": "Another “World’s First” SuperApp",
-      "ru": "Очередной «первый в мире» SuperApp",
-      "topic": [
-        "Digital platforms",
-        "Цифровые платформы"
-      ],
-      "url": "https://habr.com/ru/articles/479716/"
-    },
-    {
-      "year": 2019,
-      "en": "On Online Doctor Appointment Services",
-      "ru": "Про сервисы для записи к врачу",
-      "topic": [
-        "Digital health · Market overview",
-        "Цифровое здравоохранение · Обзор рынка"
-      ],
-      "url": "https://habr.com/ru/articles/463369/"
-    }
-  ],
   "avatarSource": "https://avatars.githubusercontent.com/u/11045866?v=4&s=400",
   "name": {
     "en": "Dmitry Grechkin",

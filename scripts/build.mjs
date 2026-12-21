@@ -58,13 +58,12 @@ function render(lang) {
   const name = profile.name[lang];
   const title = `${name} — ${l('Academic website', 'Академический сайт')}`;
   const description = l(
-    'Research interests, publications and essays by Dmitry Grechkin on healthcare financing, expenditure forecasting and digital health.',
-    'Научные интересы, публикации и эссе Дмитрия Гречкина о финансировании здравоохранения, прогнозировании расходов и цифровом здравоохранении.',
+    'Research interests and publications by Dmitry Grechkin on healthcare financing, expenditure forecasting and digital health.',
+    'Научные интересы и публикации Дмитрия Гречкина о финансировании здравоохранения, прогнозировании расходов и цифровом здравоохранении.',
   );
   const nav = [
     ['research', l('Research', 'Исследования')],
     ['publications', l('Publications', 'Публикации')],
-    ['essays', l('Articles & Essays', 'Статьи и эссе')],
   ];
 
   const publications = profile.publications.map((paper) => {
@@ -93,15 +92,6 @@ function render(lang) {
       </div>
     </li>`;
   }).join('');
-
-  const essays = profile.essays.map((essay) => `
-    <li class="entry">
-      <time datetime="${essay.year}">${essay.year}</time>
-      <div>
-        <h3><a href="${escape(essay.url)}" hreflang="ru">${escape(essay[lang])} ${arrow}</a></h3>
-        <p class="meta">${escape(essay.topic[ru ? 1 : 0])} · ${l('Habr', 'Хабр')}</p>
-      </div>
-    </li>`).join('');
 
   return `<!doctype html>
 <html lang="${lang}">
@@ -165,12 +155,6 @@ ${Object.entries(alternates).map(([code, path]) => `  <link rel="alternate" href
     <section class="section" id="publications">
       <h2>${l('Selected publications', 'Избранные публикации')}</h2>
       <ol class="entries" role="list">${publications}
-      </ol>
-    </section>
-    <section class="section" id="essays">
-      <h2>${l('Articles &amp; Essays', 'Статьи и эссе')}</h2>
-      <p class="subnote">${l('Published on Habr in Russian.', 'Опубликованы на Хабре.')}</p>
-      <ol class="entries" role="list">${essays}
       </ol>
     </section>
   </main>

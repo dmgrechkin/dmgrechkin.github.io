@@ -160,7 +160,7 @@ h2 { font-size: clamp(1.5rem, 3.2vw, 2rem); }
 }
 .entry:first-child { padding-top: 0; }
 .entry:last-child { padding-bottom: 0; border-bottom: 0; }
-.entry time, .meta, .subnote, footer { font-size: .875rem; color: var(--muted); }
+.entry time, .meta, footer { font-size: .875rem; color: var(--muted); }
 .entry time { font-variant-numeric: tabular-nums; padding-top: .2rem; }
 .entry h3 {
   margin: 0;
@@ -178,7 +178,6 @@ h2 { font-size: clamp(1.5rem, 3.2vw, 2rem); }
   text-decoration-color: currentColor;
 }
 .meta { margin: .25rem 0; }
-.subnote { margin: 0 0 .75rem; }
 .source { gap: .45rem; padding-inline: .5rem; margin-inline-start: -.5rem; }
 footer { border-top: 1px solid var(--line); padding-block: 1.5rem 2.5rem; }
 
