@@ -56,7 +56,6 @@ function render(lang) {
   const other = l('ru', 'en');
   const url = absolute(routes[lang]);
   const name = profile.name[lang];
-  const featuredProfiles = profile.profiles.filter(([label]) => profile.featuredProfiles.includes(label));
   const title = `${name} — ${l('Academic website', 'Академический сайт')}`;
   const description = l(
     'Research interests, publications and essays by Dmitry Grechkin on healthcare financing, expenditure forecasting and digital health.',
@@ -66,7 +65,6 @@ function render(lang) {
     ['research', l('Research', 'Исследования')],
     ['publications', l('Publications', 'Публикации')],
     ['essays', l('Articles & Essays', 'Статьи и эссе')],
-    ['profiles', l('Profiles', 'Профили')],
   ];
 
   const publications = profile.publications.map((paper) => {
@@ -152,7 +150,7 @@ ${Object.entries(alternates).map(([code, path]) => `  <link rel="alternate" href
         <p class="affiliation">${escape(profile.affiliation[lang])}</p>
         <p class="bio">${escape(profile.bio[lang])}</p>
         <ul class="intro-profiles" role="list">
-          ${featuredProfiles.map(([label, , link]) => `<li><a href="${escape(link)}" rel="me">${escape(label)} ${arrow}</a></li>`).join('\n          ')}
+          ${profile.profiles.map(([label, , link]) => `<li><a href="${escape(link)}" rel="me">${escape(label)} ${arrow}</a></li>`).join('\n          ')}
         </ul>
       </div>
     </section>
@@ -172,12 +170,6 @@ ${Object.entries(alternates).map(([code, path]) => `  <link rel="alternate" href
       <p class="subnote">${l('Published on Habr in Russian.', 'Опубликованы на Хабре.')}</p>
       <ol class="entries" role="list">${essays}
       </ol>
-    </section>
-    <section class="section" id="profiles">
-      <h2>${l('Profiles &amp; identifiers', 'Профили и идентификаторы')}</h2>
-      <ul class="profile-list" role="list">
-        ${profile.profiles.map(([label, identifier, link]) => `<li><a href="${escape(link)}" rel="me"><span>${escape(label)}${identifier ? `<small>${escape(identifier)}</small>` : ''}</span>${arrow}</a></li>`).join('\n        ')}
-      </ul>
     </section>
   </main>
   <footer class="wrap">© ${escape(name)}</footer>

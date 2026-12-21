@@ -13,14 +13,14 @@
       "https://scholar.google.com/citations?user=PRhNCGYAAAAJ"
     ],
     [
+      "eLIBRARY.RU",
+      "AuthorID 966326",
+      "https://elibrary.ru/author_profile.asp?authorid=966326"
+    ],
+    [
       "GitHub",
       "@dmgrechkin",
       "https://github.com/dmgrechkin"
-    ],
-    [
-      "Habr",
-      "@dgrechkin",
-      "https://habr.com/ru/users/dgrechkin/"
     ]
   ],
   "topics": [
@@ -162,9 +162,5 @@
   "affiliation": {
     "en": "Bauman Moscow State Technical University",
     "ru": "МГТУ им. Н. Э. Баумана"
-  },
-  "featuredProfiles": [
-    "ORCID",
-    "Google Scholar"
-  ]
+  }
 }
