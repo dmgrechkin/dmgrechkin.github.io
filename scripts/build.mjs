@@ -75,9 +75,10 @@ function render(lang) {
         pages && `${l('pp.', 'с.')} ${pages}`,
       ].filter(Boolean).map(escape).join(', '))
       .join('; ');
+    const sourceLabel = paper.format ? `${l('Full text', 'Полный текст')} (${paper.format})` : l('Journal issue', 'Выпуск журнала');
     const links = [
       paper.doi && ['DOI', paperUrl(paper)],
-      paper.url && [l('Full text', 'Полный текст') + ` (${paper.format})`, paper.url],
+      paper.url && [sourceLabel, paper.url],
     ].filter(Boolean);
     const heading = escape(paper[lang]);
     return `
@@ -154,11 +155,11 @@ ${Object.entries(alternates).map(([code, path]) => `  <link rel="alternate" href
       </ul>
     </section>
     <section class="section" id="publications">
-      <h2>${l('Selected publications', 'Избранные публикации')}</h2>
+      <h2>${l('Publications', 'Публикации')}</h2>
       <ol class="entries" role="list">${publications}
       </ol>
       ${elibraryUrl ? `<div class="publication-catalogue">
-        <a class="source" href="${escape(elibraryUrl)}">${l('More publications on eLIBRARY.RU', 'Другие публикации в eLIBRARY.RU')} ${arrow}</a>
+        <a class="source" href="${escape(elibraryUrl)}">${l('Publication list on eLIBRARY.RU', 'Список публикаций в eLIBRARY.RU')} ${arrow}</a>
       </div>` : ''}
     </section>
   </main>

@@ -110,12 +110,33 @@
       ]
     },
     {
+      "year": 2018,
+      "en": "Breakthrough Technologies for Financing Healthcare and the Russian Economy",
+      "ru": "Прорывные технологии финансирования здравоохранения и экономики России",
+      "volume": "8",
+      "issue": "5",
+      "pages": "8–15",
+      "url": "https://s-lib.com/issues/eiu_2018_05_t8/"
+    },
+    {
+      "year": 2017,
+      "en": "Medical Savings Accounts as a Tool for Improving the System of Financing Health Care and the Russian Economy",
+      "ru": "Медицинские накопительные счета как инструмент совершенствования системы финансирования здравоохранения и экономики России",
+      "volume": "3",
+      "issue": "12",
+      "pages": "83–93",
+      "url": "https://ibm5.ru/uploads/s/x/p/d/xpdbpwymfmfu/file/HNU6vTyI.pdf",
+      "format": "PDF"
+    },
+    {
       "year": 2017,
       "en": "Health Financing System in Singapore",
       "ru": "Система финансирования здравоохранения в Сингапуре",
       "pages": "45–52",
       "url": "https://sokolov.expert/uploads/s/n/r/h/nrhavhpaj4pq/file/MqnG2aR5.pdf",
-      "format": "PDF"
+      "format": "PDF",
+      "volume": "5",
+      "issue": "9"
     }
   ],
   "avatarSource": "https://avatars.githubusercontent.com/u/11045866?v=4&s=400",
