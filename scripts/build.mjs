@@ -68,11 +68,13 @@ function render(lang) {
   ];
 
   const publications = profile.publications.map((paper) => {
-    const citation = [
-      paper.volume && `${l('vol.', 'т.')} ${paper.volume}`,
-      paper.issue && `${l('no.', '№')} ${paper.issue}`,
-      paper.pages && `${l('pp.', 'с.')} ${paper.pages}`,
-    ].filter(Boolean).map(escape).join(', ');
+    const citation = (paper.citations ?? [paper])
+      .map(({ volume, issue, pages }) => [
+        volume && `${l('vol.', 'т.')} ${volume}`,
+        issue && `${l('no.', '№')} ${issue}`,
+        pages && `${l('pp.', 'с.')} ${pages}`,
+      ].filter(Boolean).map(escape).join(', '))
+      .join('; ');
     const links = [
       paper.doi && ['DOI', paperUrl(paper)],
       paper.url && [l('Full text', 'Полный текст') + ` (${paper.format})`, paper.url],
