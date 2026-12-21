@@ -5,6 +5,7 @@
   --muted: #505a6b;
   --accent: #1747b0;
   --line: #e1e6ee;
+  --button-line: #919bad;
   --hover: #eef3fb;
   --sans: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
   --pad: clamp(1.125rem, 5vw, 3rem);
@@ -17,6 +18,7 @@ html[data-theme="dark"] {
   --muted: #b5c0d3;
   --accent: #a9c5ff;
   --line: #30394c;
+  --button-line: #66748c;
   --hover: #222f46;
 }
 
@@ -28,6 +30,7 @@ html[data-theme="dark"] {
     --muted: #b5c0d3;
     --accent: #a9c5ff;
     --line: #30394c;
+    --button-line: #66748c;
     --hover: #222f46;
   }
 }
@@ -98,8 +101,37 @@ h1, h2 {
 h1 { font-size: clamp(2.125rem, 6.5vw, 4.5rem); letter-spacing: -.065em; }
 h2 { font-size: clamp(1.5rem, 3.2vw, 2rem); }
 .other-name { color: var(--muted); margin: .5rem 0 0; }
-.role { margin: 0 0 .45rem; color: var(--accent); font-weight: 650; }
+.role { margin: 0; font-weight: 650; text-wrap: balance; }
+.affiliation { margin: .35rem 0 .9rem; color: var(--muted); text-wrap: balance; }
 .bio { margin: 0; max-width: 58ch; font-size: clamp(1rem, 1.85vw, 1.125rem); }
+
+.intro-profiles {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .625rem;
+  padding: 0;
+  margin: 1.25rem 0 0;
+  list-style: none;
+}
+
+.intro-profiles a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: .45rem;
+  width: 100%;
+  min-height: 44px;
+  padding: .375rem .875rem;
+  border: 1px solid var(--button-line);
+  border-radius: 999px;
+  color: var(--ink);
+  font-size: .875rem;
+  font-weight: 650;
+  text-decoration: none;
+}
+
+.intro-profiles a:hover { background: var(--hover); border-color: var(--accent); }
+.intro-profiles a span { color: var(--accent); }
 
 .section {
   display: grid;
@@ -170,11 +202,20 @@ footer { border-top: 1px solid var(--line); padding-block: 1.5rem 2.5rem; }
 @media (max-width: 44rem) {
   .nav { width: 100%; }
   .intro {
-    grid-template-columns: minmax(0, 1fr) clamp(4.5rem, 21vw, 8rem);
-    grid-template-areas: "heading portrait" "body body";
-    align-items: center;
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas: "portrait" "heading" "body";
+    gap: 1rem;
+    justify-items: center;
+    text-align: center;
   }
-  .portrait { border-radius: 10px; }
+  .portrait { width: clamp(6rem, 25vw, 8rem); border-radius: 50%; }
+  .intro-profiles {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    max-width: 24rem;
+    margin-inline: auto;
+  }
+  .intro-profiles li:last-child:nth-child(odd) { grid-column: 1 / -1; }
   .section { display: block; }
   .section h2 { margin-bottom: 1rem; }
   .topics, .profile-list { grid-template-columns: minmax(0, 1fr); }

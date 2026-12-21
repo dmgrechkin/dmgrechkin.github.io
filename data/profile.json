@@ -163,5 +163,14 @@
   "journal": {
     "en": "Ekonomika i upravlenie: problemy, resheniya",
     "ru": "Экономика и управление: проблемы, решения"
-  }
+  },
+  "affiliation": {
+    "en": "Bauman Moscow State Technical University",
+    "ru": "МГТУ им. Н. Э. Баумана"
+  },
+  "featuredProfiles": [
+    "ORCID",
+    "Google Scholar",
+    "OpenAlex"
+  ]
 }

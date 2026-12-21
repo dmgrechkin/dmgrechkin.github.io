@@ -31,6 +31,7 @@ function schemaFor(lang, url, description) {
         alternateName: profile.name[lang === 'en' ? 'ru' : 'en'],
         url: absolute('/'),
         image: absolute(profile.avatar),
+        affiliation: { '@type': 'CollegeOrUniversity', name: profile.affiliation[lang] },
         sameAs: profile.profiles.map(([, , link]) => link),
         knowsAbout: profile.topics.map((topic) => topic[lang === 'en' ? 0 : 1]),
       },
@@ -55,6 +56,7 @@ function render(lang) {
   const other = l('ru', 'en');
   const url = absolute(routes[lang]);
   const name = profile.name[lang];
+  const featuredProfiles = profile.profiles.filter(([label]) => profile.featuredProfiles.includes(label));
   const title = `${name} — ${l('Academic website', 'Академический сайт')}`;
   const description = l(
     'Research interests, publications and essays by Dmitry Grechkin on healthcare financing, expenditure forecasting and digital health.',
@@ -147,7 +149,11 @@ ${Object.entries(alternates).map(([code, path]) => `  <link rel="alternate" href
       <img class="portrait" src="${escape(profile.avatar)}" alt="${l('Portrait of Dmitry Grechkin', 'Портрет Дмитрия Гречкина')}" width="400" height="400" decoding="async">
       <div class="intro-body">
         <p class="role">${escape(profile.role[lang])}</p>
+        <p class="affiliation">${escape(profile.affiliation[lang])}</p>
         <p class="bio">${escape(profile.bio[lang])}</p>
+        <ul class="intro-profiles" role="list">
+          ${featuredProfiles.map(([label, , link]) => `<li><a href="${escape(link)}" rel="me">${escape(label)} ${arrow}</a></li>`).join('\n          ')}
+        </ul>
       </div>
     </section>
     <section class="section" id="research">
