@@ -62,7 +62,7 @@ function render(lang) {
     'Научные интересы и публикации Дмитрия Гречкина о финансировании здравоохранения, прогнозировании расходов и цифровом здравоохранении.',
   );
   const nav = [
-    ['research', l('Research', 'Исследования')],
+    ['research', l('Interests', 'Интересы')],
     ['publications', l('Publications', 'Публикации')],
   ];
 
@@ -74,7 +74,7 @@ function render(lang) {
         pages && `${l('pp.', 'с.')} ${pages}`,
       ].filter(Boolean).map(escape).join(', '))
       .join('; ');
-    const sourceLabel = paper.format ? `${l('Full text', 'Полный текст')} (${paper.format})` : l('Journal issue', 'Выпуск журнала');
+    const sourceLabel = paper.format ? `${l('Text', 'Текст')} (${paper.format})` : l('Journal issue', 'Выпуск журнала');
     const links = [
       paper.doi && ['DOI', paperUrl(paper)],
       paper.url && [sourceLabel, paper.url],
