@@ -3,6 +3,7 @@ import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 const root = new URL('../', import.meta.url);
 const profile = JSON.parse(readFileSync(new URL('data/profile.json', root), 'utf8'));
 const routes = { en: '/', ru: '/ru/' };
+const copyrightYear = new Date().getUTCFullYear();
 const alternates = { ...routes, 'x-default': routes.en };
 const escape = (value) => String(value).replace(/[&<>"']/g, (char) => ({
   '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;',
@@ -32,7 +33,7 @@ function schemaFor(lang, url, description) {
         url: absolute('/'),
         image: absolute(profile.avatar),
         affiliation: { '@type': 'CollegeOrUniversity', name: profile.affiliation[lang] },
-        sameAs: profile.profiles.map(([, , link]) => link),
+        sameAs: [...profile.profiles.map(([, , link]) => link), profile.github],
         knowsAbout: profile.topics.map((topic) => topic[lang === 'en' ? 0 : 1]),
       },
       ...profile.publications.map((paper) => ({
@@ -164,7 +165,7 @@ ${Object.entries(alternates).map(([code, path]) => `  <link rel="alternate" href
       </ol>
     </section>
   </main>
-  <footer class="wrap">© ${escape(name)}</footer>
+  <footer class="wrap">© ${copyrightYear} ${escape(name)} · <a href="${escape(profile.github)}" rel="me">GitHub</a></footer>
 </body>
 </html>
 `;

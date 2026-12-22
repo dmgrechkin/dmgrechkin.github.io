@@ -18,9 +18,9 @@
       "https://elibrary.ru/author_profile.asp?authorid=966326"
     ],
     [
-      "GitHub",
-      "@dmgrechkin",
-      "https://github.com/dmgrechkin"
+      "ResearchGate",
+      "",
+      "https://www.researchgate.net/profile/Dmitry-Grechkin"
     ]
   ],
   "topics": [
@@ -173,5 +173,6 @@
   "workplace": {
     "en": "I work at Yandex",
     "ru": "Работаю в Яндексе"
-  }
+  },
+  "github": "https://github.com/dmgrechkin"
 }
