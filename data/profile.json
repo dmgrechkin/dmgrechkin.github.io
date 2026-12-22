@@ -149,8 +149,14 @@
     "ru": "Дмитрий Гречкин"
   },
   "role": {
-    "en": "Mathematical and Instrumental Methods in Economics · Economics of Innovation",
-    "ru": "Математические и инструментальные методы в экономике · Экономика инноваций"
+    "en": [
+      "Mathematical and Computational Methods in Economics",
+      "Economics of Innovation"
+    ],
+    "ru": [
+      "Математические и инструментальные методы в экономике",
+      "Экономика инноваций"
+    ]
   },
   "bio": {
     "en": "Research interests: digital health, medical savings accounts, and AI in medicine.",

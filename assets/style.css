@@ -7,6 +7,7 @@
   --line: #e1e6ee;
   --button-line: #919bad;
   --hover: #eef3fb;
+  --reading: Arial, 'Helvetica Neue', sans-serif;
   --sans: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
   --pad: clamp(1.125rem, 5vw, 3rem);
 }
@@ -41,7 +42,7 @@ body {
   margin: 0;
   background: var(--bg);
   color: var(--ink);
-  font: 1rem/1.65 var(--sans);
+  font: 1rem/1.65 var(--reading);
 }
 
 a { color: var(--accent); text-underline-offset: .23em; }
@@ -93,17 +94,25 @@ a:focus-visible, button:focus-visible, main:focus-visible {
 }
 h1, h2 {
   margin: 0;
+  font-family: var(--sans);
   line-height: 1.12;
   font-weight: 700;
   letter-spacing: -.04em;
   text-wrap: balance;
 }
-h1 { font-size: clamp(2.125rem, 6.5vw, 4.5rem); letter-spacing: -.065em; }
+h1 { font-size: clamp(2.125rem, 6.5vw, 4.5rem); letter-spacing: -.055em; font-weight: 750; }
 h2 { font-size: clamp(1.5rem, 3.2vw, 2rem); }
 .other-name { color: var(--muted); margin: .5rem 0 0; }
-.role { margin: 0; font-weight: 650; text-wrap: balance; }
+.directions {
+  margin: 0 0 .75rem;
+  padding: 0;
+  list-style: none;
+  font: 600 clamp(1.0625rem, 2.2vw, 1.3125rem)/1.35 var(--sans);
+  text-wrap: balance;
+}
+.directions li + li { margin-top: .2rem; }
 .affiliation { margin: .35rem 0 .9rem; color: var(--muted); text-wrap: balance; }
-.bio { margin: 0; max-width: 58ch; font-size: clamp(1rem, 1.85vw, 1.125rem); }
+.bio { margin: 0; max-width: 58ch; font-size: 1rem; }
 
 .intro-profiles {
   display: flex;
@@ -164,9 +173,7 @@ h2 { font-size: clamp(1.5rem, 3.2vw, 2rem); }
 .entry time { font-variant-numeric: tabular-nums; padding-top: .2rem; }
 .entry h3 {
   margin: 0;
-  font-size: 1.125rem;
-  font-weight: 650;
-  line-height: 1.45;
+  font: 650 1.0625rem/1.45 var(--sans);
   overflow-wrap: anywhere;
 }
 .entry h3 a {
@@ -178,7 +185,15 @@ h2 { font-size: clamp(1.5rem, 3.2vw, 2rem); }
   text-decoration-color: currentColor;
 }
 .meta { margin: .25rem 0; }
-.source { gap: .45rem; padding-inline: .5rem; margin-inline-start: -.5rem; }
+.source {
+  gap: .4rem;
+  padding: .25rem .75rem;
+  border: 1px solid var(--button-line);
+  border-radius: 999px;
+  font-size: .8125rem;
+  text-decoration: none;
+}
+.source:hover { background: var(--hover); border-color: var(--accent); }
 footer { border-top: 1px solid var(--line); padding-block: 1.5rem 2.5rem; }
 
 .skip { position: absolute; inset-inline-start: 1rem; top: -10rem; padding: .75rem; background: var(--bg); }
@@ -220,4 +235,4 @@ footer { border-top: 1px solid var(--line); padding-block: 1.5rem 2.5rem; }
   body { background: white; color: black; }
 }
 
-.sources { display: flex; flex-wrap: wrap; column-gap: 1.25rem; }
+.sources { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: .625rem; }

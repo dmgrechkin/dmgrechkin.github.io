@@ -139,7 +139,9 @@ ${Object.entries(alternates).map(([code, path]) => `  <link rel="alternate" href
       </div>
       <img class="portrait" src="${escape(profile.avatar)}" alt="${l('Portrait of Dmitry Grechkin', 'Портрет Дмитрия Гречкина')}" width="400" height="400" decoding="async">
       <div class="intro-body">
-        <p class="role">${escape(profile.role[lang])}</p>
+        <ul class="directions" role="list">
+          ${profile.role[lang].map((direction) => `<li>${escape(direction)}</li>`).join('\n          ')}
+        </ul>
         <p class="affiliation">
           ${escape(profile.affiliation[lang])}
           <br>${escape(profile.workplace[lang])}
