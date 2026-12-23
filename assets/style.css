@@ -177,7 +177,6 @@ h2 { font-size: clamp(1.5rem, 3.2vw, 2rem); }
   align-items: center;
   justify-content: center;
   gap: .45rem;
-  width: 100%;
   min-height: 44px;
   padding: .375rem .875rem;
   border-radius: 999px;
@@ -189,7 +188,8 @@ h2 { font-size: clamp(1.5rem, 3.2vw, 2rem); }
 }
 
 .intro-profiles a:hover { background: var(--hover); }
-.intro-profiles a span { color: var(--accent); }
+.intro-profiles a, .source { white-space: nowrap; }
+.external-icon { flex: none; }
 
 .section {
   display: grid;
@@ -257,8 +257,7 @@ footer { border-top: 1px solid var(--line); padding-block: 1.5rem 2.5rem; }
   }
   .portrait { width: clamp(6rem, 25vw, 8rem); border-radius: 50%; }
   .intro-profiles {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+    justify-content: center;
     max-width: 24rem;
     margin-inline: auto;
   }

@@ -10,7 +10,7 @@ const escape = (value) => String(value).replace(/[&<>"']/g, (char) => ({
 })[char]);
 const absolute = (path) => new URL(path, profile.site).href;
 const paperUrl = (paper) => paper.doi ? `https://doi.org/${paper.doi}` : paper.url;
-const arrow = '<span aria-hidden="true">↗</span>';
+const arrow = '<svg class="external-icon" width="12" height="12" viewBox="0 0 16 16" fill="none" aria-hidden="true" focusable="false"><path d="M4 12 12 4M6 4h6v6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>';
 
 function schemaFor(lang, url, description) {
   const personId = absolute('/#person');
